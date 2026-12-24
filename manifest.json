@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "CF Tag Lens",
+  "version": "1.0.0",
+  "description": "Lists the problems a Codeforces user has solved, filtered by tag and rating, minus the ones you have already solved.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://codeforces.com/profile/*", "https://www.codeforces.com/profile/*"],
+      "js": ["core.js", "content.js"],
+      "css": ["panel.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

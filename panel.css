@@ -1,0 +1,78 @@
+/* Everything is scoped to .cftl so the rest of Codeforces is untouched. */
+.cftl {
+  clear: both;
+  margin: 1em 0;
+  padding: 1em;
+  border: 1px solid #b9b9b9;
+  border-radius: 6px;
+  background: #fff;
+  color: #222;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.cftl [hidden] { display: none !important; }
+
+.cftl header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+.cftl h3 { margin: 0; font-size: 16px; color: #3b5998; }
+.cftl p { margin: 0.75em 0; }
+.cftl .cftl-status:empty { display: none; }
+.cftl .cftl-status, .cftl .cftl-note { color: #595959; }
+
+.cftl button, .cftl input, .cftl select {
+  box-sizing: border-box;
+  width: auto;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.cftl button {
+  padding: 3px 10px;
+  border: 1px solid #b9b9b9;
+  border-radius: 4px;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+.cftl button:hover:not(:disabled) { border-color: #3b5998; }
+.cftl button:disabled { opacity: 0.45; cursor: default; }
+.cftl button[aria-pressed="true"] { border-color: #3b5998; background: #3b5998; color: #fff; }
+.cftl :focus-visible { outline: 2px solid #3b5998; outline-offset: 2px; }
+
+.cftl input[type="number"] { width: 6em; }
+.cftl input[type="text"] { width: 12em; }
+.cftl input[type="number"], .cftl input[type="text"], .cftl select {
+  padding: 3px 6px;
+  border: 1px solid #b9b9b9;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.cftl .cftl-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0.75em 0; }
+
+.cftl .cftl-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin: 0.75em 0;
+}
+
+.cftl .cftl-table { overflow-x: auto; }
+.cftl table { width: 100%; margin-bottom: 0.75em; border-collapse: collapse; }
+.cftl th, .cftl td {
+  padding: 5px 8px;
+  border-bottom: 1px solid #e1e1e1;
+  text-align: left;
+  vertical-align: top;
+}
+.cftl th { font-weight: bold; }
+.cftl td:nth-child(2), .cftl td:nth-child(3), .cftl td:nth-child(5) { white-space: nowrap; }
